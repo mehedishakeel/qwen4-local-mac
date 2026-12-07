@@ -1,0 +1,8 @@
+# Never commit GGUF weights (20+ GB) or local env overrides to GitHub
+models/
+*.gguf
+*.gguf_file
+.env
+*.log
+.DS_Store
+__pycache__/
