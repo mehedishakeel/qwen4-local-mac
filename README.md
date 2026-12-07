@@ -29,7 +29,7 @@ Combined with **Q8_0 KV cache** (`-ctk q8_0 -ctv q8_0`), **Flash Attention** (`-
 
 ### 1. Clone and run setup
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/mehedishakeel/qwen4-local-mac.git
 cd qwen4-local-mac
 ./setup.sh
 ```
